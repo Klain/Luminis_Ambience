@@ -1,0 +1,27 @@
+name: LuminisAmbient
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  LuminisAmbient:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: es.luminis.ambient
+        MARKETING_VERSION: 1.0.0
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Luminis Ambient
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - audio
